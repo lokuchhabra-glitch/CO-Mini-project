@@ -1,5 +1,3 @@
-<img width="498" height="305" alt="Screenshot 2026-12-05 211153" src="https://github.com/user-attachments/assets/900484f9-2125-4d59-b932-1c9e31cc1eab" />
-# Design and Verification of Binary Addition Circuits Using Logic Gates
 
 ## Abstract
 
@@ -319,3 +317,9 @@ The complete set of Half Adder and Full Adder truth-table rows is
 included in the Results & Discussion section. These rows can be used
 directly to compare simulated outputs with theoretical outputs during
 practical verification.
+
+
+Test 1 :
+<img width="498" height="305" alt="Screenshot 2026-12-05 211153" src="https://github.com/user-attachments/assets/900484f9-2125-4d59-b932-1c9e31cc1eab" />
+# Design and Verification of Binary Addition Circuits Using Logic Gates
+
